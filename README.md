@@ -1,12 +1,19 @@
 <h1 align="center">Nicola Ranzolin</h1>
 <br>
 
-Computer Engineer focused on building high-performance software and robotic systems, with strong interests in computer vision, deep learning, optimization, and systems engineering.
+MSc student in Computer Engineering AI & Robotics at the University of Padua, focused on the design and development of intelligent robotic systems.
 
-Developing autonomous marine robotic systems with the Nautilus UniPD team.
-Built various robot experiments, simulations, and hackathon projects.
+My work spans autonomous systems engineering, computer vision, perception, embedded control, and robotic manipulation, with a focus on integrating hardware and software into functional autonomous platforms.
 
-Interested in challenging engineering problems, efficient architectures, and intelligent systems deployed in the real world.
+Currently working in marine robotics R&D at Nautilus UniPD, contributing to the development of autonomous surface vehicles, robotic manipulation systems, and integrated perception architectures.
+
+---
+
+<h3>What I'm Working On</h3>
+
+Developing autonomous marine robotic platforms, integrating perception, sensing and robotic manipulation for underwater inspection and environmental monitoring.
+
+Designing an open-source 3-DOF robotic manipulator for autonomous surface vehicles, with a focus on lightweight mechanical architecture, embedded control and underwater operation.
 
 ---
 
@@ -76,32 +83,10 @@ Interested in challenging engineering problems, efficient architectures, and int
   </tr>
 </table>
 
-
-
-
----
-
-<h3>GitHub Analytics</h3>
-
-<p align="center">
-
-  <img height="200px" src="https://stats-steel-five.vercel.app/api?username=nRanzo&show_icons=true&theme=radical&hide_progress=true&&hide_border=true"/>
-
-</p>
-<!--
-<p align="center">
-  <img src="https://github.com/nRanzo/nRanzo/blob/output/github-snake-dark.svg" alt="snake animation" width="100%" />
-</p>
- -->
-
 ---
 <p align="center">
-  <b>Let's Connect</b><br>
+  <b>Same interests? Let's connect</b><br><br>
   <a href="https://www.linkedin.com/in/nranzolin/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nRanzo&label=Profile%20Views&color=0e75b6&style=flat-square" alt="nRanzo" />
 </p>
